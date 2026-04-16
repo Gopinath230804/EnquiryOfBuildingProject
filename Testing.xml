@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="IshaHomes Suite">
+
+    <listeners>
+        <listener class-name="utils.ExtentReportManager"/>
+    </listeners>
+
+    <test name="IshaHomes Tests">
+        <parameter name="browser" value="Chrome"/>
+        <classes>
+            <class name="tests.IshaHomesTest"/>
+        </classes>
+    </test>
+    <test name="IshaHomes Tests1">
+        <parameter name="browser" value="Edge"/>
+        <classes>
+            <class name="tests.IshaHomesTest"/>
+        </classes>
+    </test>
+</suite>
